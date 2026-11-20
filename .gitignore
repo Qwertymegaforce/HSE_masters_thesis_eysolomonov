@@ -1,3 +1,4 @@
 # Datasets
 
 model_training/datasets/*.csv
+*.csv
